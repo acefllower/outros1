@@ -900,3 +900,18 @@ ul.actions li.bookmark {
   -webkit-text-fill-color: #4A382B !important;
   box-shadow: none !important;
 }
+
+#main .news .kudos,
+#main .news dt.kudos,
+#main .news dd.kudos,
+#main .news dt.kudos a,
+#main .news dd.kudos a,
+#main .splash .news .kudos,
+#main .splash .news dt.kudos,
+#main .splash .news dd.kudos {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
